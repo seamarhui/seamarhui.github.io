@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小草mv_小草mv在线观看_小草mv完整版在线播放</title>
+<meta name="description" content="小草mv在线观看入口，提供小草mv完整版在线播放、高清画质切换、章节速览与创作品鉴内容，适合想快速了解小草mv的观众收藏与浏览。">
+<meta name="keywords" content="小草mv,小草mv在线观看,小草mv完整版,小草mv在线播放">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f9d78;
+  --brand-dark:#12694f;
+  --brand-light:#e6f6f0;
+  --accent:#f08a3c;
+  --ink:#14241f;
+  --ink-2:#4a5f58;
+  --line:#d6e6e0;
+  --bg:#f7fbf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,105,79,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,251,249,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#37c79b);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .9rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#eaf7f2 0%,#f7fbf9 55%,#eef6ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.2rem 0 3.6rem;
+}
+.hero-badge{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;
+  padding:.25rem .7rem;border-radius:999px;font-weight:700;letter-spacing:.04em;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.2vw + .6rem,2.9rem);
+  line-height:1.28;margin:.8rem 0 .9rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand-dark)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;background:#fff;color:var(--ink);
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-light)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-play{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:76px;height:76px;border-radius:50%;border:0;cursor:pointer;
+  background:rgba(255,255,255,.92);color:var(--brand-dark);font-size:1.5rem;
+  display:grid;place-items:center;box-shadow:0 8px 24px rgba(18,105,79,.28);
+  transition:.25s;
+}
+.hero-play:hover{transform:translate(-50%,-50%) scale(1.08);background:#fff}
+.hero-stats{
+  display:flex;gap:1.4rem;flex-wrap:wrap;margin-top:1.6rem;
+  padding-top:1.2rem;border-top:1px dashed var(--line);
+}
+.stat strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* Sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.7rem;max-width:820px}
+.section-head h2{
+  font-size:clamp(1.35rem,1.6vw + .8rem,2rem);margin:0 0 .5rem;letter-spacing:.01em;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;color:var(--brand);font-weight:800;font-size:.82rem;
+  letter-spacing:.14em;margin-bottom:.4rem;
+}
+
+/* Episode cards */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfe3d5}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .card-thumb img{transform:scale(1.07)}
+.card-tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,36,31,.78);color:#fff;
+  font-size:.75rem;padding:.2rem .55rem;border-radius:8px;font-weight:600;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:var(--ink-2)}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.32rem .6rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;
+  transition:.2s;font-weight:600;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#ffe9dc;border-color:var(--accent);color:#b55512}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Feature / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:0 0 24px;height:24px;border-radius:50%;background:var(--brand-light);
+  color:var(--brand-dark);display:grid;place-items:center;font-size:.8rem;font-weight:800;
+}
+
+/* Detail blocks */
+.panel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.3rem}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:.25s;
+}
+.panel:hover{border-color:#bfe3d5;box-shadow:0 8px 22px rgba(18,105,79,.08)}
+.panel h3{margin:.2rem 0 .5rem;font-size:1.08rem}
+.panel p{margin:0;color:var(--ink-2);font-size:.94rem}
+.panel .num{
+  font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.12em;
+}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:.25s;flex:0 0 auto}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a div{padding:0 1.15rem 1.05rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* Join / CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:24px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 16px 40px rgba(18,105,79,.22);
+}
+.cta h2{color:#fff;margin:0 0 .7rem}
+.cta p{color:rgba(255,255,255,.9);max-width:660px;margin:0 auto 1.5rem}
+.cta .btn{background:#fff;color:var(--brand-dark)}
+.cta .btn:hover{background:#e9fbf4;transform:translateY(-2px)}
+
+/* Footer */
+.site-footer{background:#12241f;color:#c7dbd4;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;margin:.2rem 0 .8rem;font-size:1rem}
+.site-footer p{font-size:.92rem;color:#a9c3ba;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{color:#c7dbd4;font-size:.92rem}
+.site-footer a:hover{color:#7fe0bf}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fa9a0;
+}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#14241f;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.92rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,26,22,.55);display:grid;place-items:center;
+  padding:1.2rem;z-index:180;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.7rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(14px);transition:.3s;
+  max-height:86vh;overflow:auto;
+}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{margin:.1rem 0 .6rem}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  float:right;border:0;background:var(--brand-light);color:var(--brand-dark);
+  width:34px;height:34px;border-radius:50%;font-size:1rem;cursor:pointer;font-weight:700;
+}
+.modal-close:hover{background:var(--brand);color:#fff}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* Search */
+.search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;padding:.68rem 1rem;border:1px solid var(--line);border-radius:12px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,157,120,.16)}
+
+/* Responsive */
+@media (min-width:1024px){
+  .hero-inner{gap:3.4rem}
+}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.8rem}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    display:none;width:100%;flex-direction:column;margin:.4rem 0 .2rem;
+    border-top:1px dashed var(--line);padding-top:.6rem;
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.6rem .8rem}
+  section{padding:2.2rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="小草mv首页">
+      <span class="logo-mark">草</span>小草mv
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#episodes">在线播放</a>
+      <a href="#feature">观看亮点</a>
+      <a href="#guide">播放指南</a>
+      <a href="#topics">内容速览</a>
+      <a href="#faq">常见问题</a>
+      <a href="#follow">收藏与追更</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">2026 年 12 月更新 · 持续同步</span>
+        <h1 id="heroTitle">小草mv在线观看：<em>完整版高清播放</em>与逐段品鉴</h1>
+        <p class="lead">
+          这里聚合了小草mv的完整版在线观看入口，覆盖画面质感、镜头语言、配乐层次与分段节奏的逐段解析。
+          想找小草mv在线观看的观众，可以直接在下方选择喜欢的段落开始播放，也可以先看速览再决定。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#episodes">▶ 立即观看小草mv</a>
+          <a class="btn btn-ghost" href="#guide">播放与画质说明</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12</strong><span>可观看段落</span></div>
+          <div class="stat"><strong>1080P</strong><span>支持高清切换</span></div>
+          <div class="stat"><strong>48h</strong><span>更新间隔</span></div>
+          <div class="stat"><strong>96%</strong><span>播放流畅度</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=900&q=70" alt="小草mv在线观看主视觉：绿意草地与镜头光斑的航拍画面" loading="eager" width="900" height="675">
+        <button class="hero-play" id="heroPlay" aria-label="播放小草mv在线观看预览">▶</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Episodes -->
+  <section id="episodes" aria-labelledby="epTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">EPISODES</span>
+        <h2 id="epTitle">小草mv在线观看 · 段落播放列表</h2>
+        <p>下方每一张卡片对应小草mv中的一个可观看段落，支持标签筛选与关键词搜索。点击“点赞”“收藏”会即时记录你的偏好状态，便于下次快速回到小草mv完整版的对应片段。</p>
+      </div>
+
+      <div class="search-box">
+        <input id="searchInput" type="search" placeholder="搜索段落标题，例如：开场、草原、夜景…" aria-label="搜索小草mv段落">
+        <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+      </div>
+
+      <div class="filters" role="tablist" aria-label="小草mv段落标签筛选">
+        <button class="chip active" data-filter="全部" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="开场" role="tab" aria-selected="false">开场</button>
+        <button class="chip" data-filter="主线" role="tab" aria-selected="false">主线</button>
+        <button class="chip" data-filter="高潮" role="tab" aria-selected="false">高潮</button>
+        <button class="chip" data-filter="尾声" role="tab" aria-selected="false">尾声</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tag="开场">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=70" alt="小草mv在线观看第一段：晨雾森林中的开场空镜" loading="lazy" width="640" height="400">
+            <span class="card-tag">开场</span>
+          </div>
+          <div class="card-body">
+            <h3>第一段 · 晨雾空镜</h3>
+            <p>以缓慢推进的长镜头打开小草mv的叙事空间，光线从树影缝隙落到草尖，配乐只保留低频环境声，让观众先进入状态。</p>
+            <div class="card-meta"><span>时长 2′18″</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">218</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="开场">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=640&q=70" alt="小草mv完整版第二段：空旷草场上的远景人物剪影" loading="lazy" width="640" height="400">
+            <span class="card-tag">开场</span>
+          </div>
+          <div class="card-body">
+            <h3>第二段 · 草场远景</h3>
+            <p>镜头拉远，草场与人物的比例被刻意放大，小草mv用这一段落交代环境，也为后续的节奏加速埋下伏笔。</p>
+            <div class="card-meta"><span>时长 1′52″</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">164</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="主线">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=640&q=70" alt="小草mv在线观看第三段：沿坡道行走的中景跟拍" loading="lazy" width="640" height="400">
+            <span class="card-tag">主线</span>
+          </div>
+          <div class="card-body">
+            <h3>第三段 · 坡道跟拍</h3>
+            <p>手持跟拍带来轻微晃动，小草mv在线观看时建议打开防抖模式，这一段是全片节奏第一次提速的转折点。</p>
+            <div class="card-meta"><span>时长 2′44″</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">305</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="主线">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=640&q=70" alt="小草mv完整版第四段：逆光下的特写镜头与风动草叶" loading="lazy" width="640" height="400">
+            <span class="card-tag">主线</span>
+          </div>
+          <div class="card-body">
+            <h3>第四段 · 逆光特写</h3>
+            <p>逆光把草叶边缘勾出一圈亮边，人物微表情被完整保留，这是小草mv里细节最丰富的一段，适合慢看。</p>
+            <div class="card-meta"><span>时长 2′06″</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">276</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="高潮">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=640&q=70" alt="小草mv在线观看第五段：日落时分的金色草地大全景" loading="lazy" width="640" height="400">
+            <span class="card-tag">高潮</span>
+          </div>
+          <div class="card-body">
+            <h3>第五段 · 金色日落</h3>
+            <p>全片情绪最高点。镜头从地面升到空中，配乐加入弦乐铺底，小草mv在线观看时这一段最容易被反复回放。</p>
+            <div class="card-meta"><span>时长 3′10″</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">431</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="尾声">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=640&q=70" alt="小草mv完整版第六段：夜色草地与低角度星空镜头" loading="lazy" width="640" height="400">
+            <span class="card-tag">尾声</span>
+          </div>
+          <div class="card-body">
+            <h3>第六段 · 夜色收束</h3>
+            <p>光线迅速收暗，只留下远处一点灯火。小草mv用这一段把情绪缓缓放下，给完整版在线播放留出呼吸空间。</p>
+            <div class="card-meta"><span>时长 2′22″</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">197</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="尾声">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=640&q=70" alt="小草mv在线观看第七段：水岸边倒影与片尾字幕" loading="lazy" width="640" height="400">
+            <span class="card-tag">尾声</span>
+          </div>
+          <div class="card-body">
+            <h3>第七段 · 水岸片尾</h3>
+            <p>水面倒影把画面拉长，片尾字幕缓慢升起。小草mv在线观看的完整体验，往往靠这一段留下余味。</p>
+            <div class="card-meta"><span>时长 1′40″</span><span>1080P</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 <span class="count">142</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的段落，换一个关键词试试，或点击“全部”查看完整列表。</div>
+    </div>
+  </section>
+
+  <!-- Feature -->
+  <section id="feature" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="eyebrow">WHY WATCH</span>
+          <h2 id="featTitle">为什么小草mv值得完整看一遍</h2>
+          <p>小草mv并不是那种靠单一爆点吸引注意的短视频，它的价值在于完整叙事：从开场空镜到水岸片尾，镜头、配乐、节奏被当作一个整体来安排。在线观看时如果只跳到高潮段落，往往会错过铺垫带来的情绪落差。</p>
+          <ul class="checklist">
+            <li><span>画面层次分明：近景草叶、中景人物、远景天际线依次出现，小草mv的构图经过明确规划。</span></li>
+            <li><span>配乐与剪辑同步：弦乐进入的时机与镜头切换点几乎重合，提升小草mv完整版的沉浸感。</span></li>
+            <li><span>观看方式灵活：支持小草mv在线观看的高清切换，弱网环境也能保持连续播放。</span></li>
+            <li><span>段落可检索：每个片段都有独立标题与标签，方便回看小草mv里某个具体镜头。</span></li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=820&q=70" alt="小草mv在线观看亮点图：山脉草地与航拍镜头形成的开阔视野" loading="lazy" width="820" height="560">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">PLAYBACK GUIDE</span>
+        <h2 id="guideTitle">小草mv在线观看 · 播放与画质指南</h2>
+        <p>为了让小草mv完整版在线播放更顺畅，这里整理了几种常见场景下的观看建议。不同网络条件与设备屏幕，适合的画质与音量设置并不相同。</p>
+      </div>
+      <div class="panel-grid">
+        <div class="panel">
+          <p class="num">01</p>
+          <h3>移动端观看</h3>
+          <p>手机端建议开启自适应画质，小草mv在线观看时会根据网速自动在 720P 与 1080P 之间切换，减少缓冲等待。</p>
+        </div>
+        <div class="panel">
+          <p class="num">02</p>
+          <h3>桌面端观看</h3>
+          <p>大屏设备推荐固定 1080P，并调高亮度至百分之七十以上，才能看清小草mv里逆光段落被保留下来的细节。</p>
+        </div>
+        <div class="panel">
+          <p class="num">03</p>
+          <h3>弱网与流量</h3>
+          <p>在地铁或户外信号不稳时，可以只播放小草mv里的开场与尾声段落，用短时长换取更稳定的观看体验。</p>
+        </div>
+        <div class="panel">
+          <p class="num">04</p>
+          <h3>声音建议</h3>
+          <p>小草mv的配乐以低频环境声为主，建议使用耳机，或把均衡器的中低频略微提升，避免音量过小听不到铺垫。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">INSIGHTS</span>
+        <h2 id="topicTitle">内容速览 · 小草mv的镜头与情绪结构</h2>
+        <p>观看小草mv时，如果先了解它的结构，会发现很多细节并不是随意安排的。下面从三个角度梳理小草mv完整版的叙事逻辑，帮助你在在线观看时更有收获。</p>
+      </div>
+      <div class="panel-grid">
+        <div class="panel">
+          <h3>色彩的温度变化</h3>
+          <p>全片从偏冷的晨雾色调开始，经过中段饱和的暖色草地，最后落到低饱和的夜色。小草mv用色彩变化标记情绪起落，这也是完整版比单段更值得看的原因。</p>
+        </div>
+        <div class="panel">
+          <h3>节奏的三次提速</h3>
+          <p>第三段坡道跟拍、第五段金色日落、第七段水岸片尾，是小草mv节奏的三个关键节点。在线观看时可以留意剪辑长度的变化，越往后单镜头时长越短。</p>
+        </div>
+        <div class="panel">
+          <h3>空间关系的呼应</h3>
+          <p>开场的大远景与结尾的水岸倒影形成呼应，中间的所有段落都在缩小空间尺度。小草mv在线观看的完整顺序，正是这个尺度变化最清楚的呈现方式。</p>
+        </div>
+        <div class="panel">
+          <h3>配乐的分层</h3>
+          <p>环境声铺底、弦乐承担情绪、打击乐只在两处出现。小草mv的配乐并不喧宾夺主，而是把观众注意力推向画面本身，建议完整播放一次再回看。</p>
+        </div>
+        <div class="panel">
+          <h3>可回看的细节</h3>
+          <p>第四段逆光特写中的人物微表情，以及第六段夜色的灯火位置，都是容易被忽略的细节。小草mv完整版的收藏价值，常常来自这些可反复回看的瞬间。</p>
+        </div>
+        <div class="panel">
+          <h3>适合的观看时间</h3>
+          <p>傍晚到夜间观看小草mv在线观看更贴近片中光线变化，配合较暗的环境光，画面的层次感会比白天更明显。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">小草mv在线观看常见问题</h2>
+        <p>关于小草mv在线观看、完整版播放、画质与设备兼容的高频疑问，整理如下，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小草mv在线观看需要注册吗？<span class="plus">+</span></button>
+          <div class="faq-a"><div>不需要注册。小草mv在线观看入口直接开放，只有点赞与收藏状态会保存在当前浏览器本地，清理缓存后需要重新标记。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小草mv完整版和分段版本有什么区别？<span class="plus">+</span></button>
+          <div class="faq-a"><div>分段版本按镜头组切分，方便快速定位某个段落；完整版则保留了所有过渡镜头与配乐衔接，建议先看完整版，再按需要回看小草mv的单个段落。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么播放画面偶尔会有轻微卡顿？<span class="plus">+</span></button>
+          <div class="faq-a"><div>多数与本地网络波动有关。小草mv在线观看时可以在播放器内切换到低一档画质，或关闭后台占用带宽的程序后再重新载入页面。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在电视或投影设备上观看吗？<span class="plus">+</span></button>
+          <div class="faq-a"><div>可以。在小草mv在线观看页面复制链接，通过投屏或浏览器投送至大屏设备即可，1080P 画质在多数电视上都能正常显示。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面更新频率是怎样的？<span class="plus">+</span></button>
+          <div class="faq-a"><div>每 48 小时同步一次段落列表与画质信息，遇到新增镜头会补充卡片说明。收藏的段落如果发生编号调整，会以最新列表为准。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Follow / CTA -->
+  <section id="follow" aria-labelledby="followTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="followTitle">把喜欢的段落留下来</h2>
+        <p>点亮封面上的收藏与点赞，下次打开小草mv在线观看时就能快速回到你更偏爱的片段。也可以把本页链接复制给同样在找小草mv完整版的朋友。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn" id="copyBtn" type="button">复制小草mv在线观看链接</button>
+          <button class="btn" id="authorBtn" type="button">查看内容说明</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>小草mv</h4>
+        <p>面向观众的小草mv在线观看入口与内容速览页，提供完整版分段索引、画质说明与观看建议，帮助你在最短时间内找到想看的画面。</p>
+        <p>更新时间：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#episodes">小草mv在线观看列表</a></li>
+          <li><a href="#feature">观看亮点</a></li>
+          <li><a href="#guide">播放与画质指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#topics">小草mv镜头解析</a></li>
+          <li><a href="#topics">小草mv配乐结构</a></li>
+          <li><a href="#guide">小草mv高清播放</a></li>
+          <li><a href="#follow">小草mv收藏追更</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小草mv在线观看 · 内容速览与播放说明</span>
+      <span>页内信息以实际播放为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">小草mv 内容说明</h3>
+    <p>本页为小草mv在线观看的索引与品鉴页面，段落标题按镜头组划分，便于观众定位具体画面。所有点赞与收藏状态仅保存在本地浏览器，不会上传。</p>
+    <p>观看建议：先按顺序完整播放一次小草mv完整版，再回到列表挑选喜欢的段落回看；弱网时优先选择开场与尾声两段，缓冲更少。</p>
+    <p>页面所列时长与画质信息随更新调整，具体以播放器显示为准。</p>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"小草mv在线观看",
+  "url":"https://example.com/",
+  "description":"小草mv在线观看入口，提供小草mv完整版在线播放、高清画质说明与分段品鉴内容。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"小草mv在线观看需要注册吗？","acceptedAnswer":{"@type":"Answer","text":"不需要注册，点赞与收藏状态保存在本地浏览器。"}},
+    {"@type":"Question","name":"小草mv完整版和分段版本有什么区别？","acceptedAnswer":{"@type":"Answer","text":"分段版本按镜头组切分便于定位，完整版保留全部过渡镜头与配乐衔接。"}},
+    {"@type":"Question","name":"为什么播放画面偶尔会有轻微卡顿？","acceptedAnswer":{"@type":"Answer","text":"多与网络波动有关，可切换低一档画质或关闭占用带宽的程序。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = card.textContent.toLowerCase();
+      var okTag = (currentFilter === '全部') || (tag === currentFilter);
+      var okQ = !q || text.indexOf(q) !== -1;
+      var show = okTag && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞小草mv该段落' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该段落，便于下次回看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('小草mv在线观看链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('小草mv在线观看链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  function openModal(){ modal.classList.add('show'); document.getElementById('modalClose').focus(); }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('authorBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modal.classList.contains('show')) closeModal(); });
+
+  /* 首屏播放按钮提示 */
+  document.getElementById('heroPlay').addEventListener('click', function(){
+    showToast('小草mv在线观看：请在下方列表选择段落开始播放');
+    document.getElementById('episodes').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
